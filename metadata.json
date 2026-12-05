@@ -1,0 +1,11 @@
+{
+  "name": "تكلم في مكاني (Speak in my Place)",
+  "description": "An AI-powered video dubbing and voiceover application using Gemini 2.5 and 3.0 models. Upload videos to generate synchronized voiceovers in Algerian Arabic, French, and English, or converse with the AI in real-time.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
